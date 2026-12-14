@@ -10,8 +10,8 @@
   "preview_urls": false,
   "routes": [
     {
-      "pattern": "enedis.stanislas.cloud",
-      "custom_domain": true
+      "pattern": "enedis.stanislas.cloud/*",
+      "zone_name": "stanislas.cloud"
     }
   ],
   "assets": {
